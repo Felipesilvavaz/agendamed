@@ -2,7 +2,7 @@
 
 Sistema web para organizar cuidados de saúde: medicamentos, consultas, exames e anotações médicas em um só lugar.
 
-**Autor:** Felipe da Silva Vaz — Análise e Desenvolvimento de Sistemas, UniFil (Londrina-PR)
+**Autor:** Felipe da Silva Vaz — Engenharia de Software, UniFil (Londrina-PR)
 
 ## Links
 
